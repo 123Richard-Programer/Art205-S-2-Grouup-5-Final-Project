@@ -1,0 +1,240 @@
+/* ==========================================================================
+   1. CORE RESET & TYPOGRAPHY STYLE (Box Model & Basics)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Strict box model compliance */
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.7;
+    color: #1e293b;
+    background-color: #f8fafc;
+}
+
+/* ==========================================================================
+   2. STICKY EXECUTIVE NAVIGATION BAR (Hover Dynamics)
+   ========================================================================== */
+header {
+    background-color: #0f172a; /* Corporate Slate Blue */
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 4px solid #b45309; /* Amber/Gold Accent Line */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.brand-logo span {
+    color: #f59e0b; /* Polished Gold Highlight */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 4px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Required Hover States & Page Highlights */
+nav ul li a:hover, 
+nav ul li a.active-page {
+    color: #ffffff;
+    background-color: #1e293b;
+    border-bottom: 2px solid #f59e0b;
+}
+
+/* ==========================================================================
+   3. CORPORATE HERO BANNER SYSTEM
+   ========================================================================== */
+.hero-showcase {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 100px 8%;
+    text-align: center;
+    border-bottom: 1px solid #334155;
+}
+
+.hero-showcase h1 {
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+    color: #ffffff;
+}
+
+.hero-showcase p {
+    font-size: 19px;
+    color: #cbd5e1;
+    max-width: 750px;
+    margin: 0 auto 35px auto;
+}
+
+/* ==========================================================================
+   4. STRUCTURAL GRID & CARD COMPONENT ARCHITECTURE
+   ========================================================================== */
+.content-wrapper {
+    padding: 80px 8%;
+}
+
+.section-header {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 50px;
+}
+
+.section-header::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: #f59e0b;
+    margin: 12px auto 0 auto;
+}
+
+/* Flexbox architecture implementation */
+.flex-layout-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.corporate-card {
+    background-color: #ffffff;
+    flex: 1 1 calc(33.333% - 30px);
+    min-width: 300px;
+    padding: 40px 30px;
+    border-radius: 6px;
+    border-top: 4px solid #334155;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.corporate-card:hover {
+    transform: translateY(-8px);
+    border-top-color: #f59e0b;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.corporate-card h3 {
+    font-size: 21px;
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.corporate-card p {
+    color: #475569;
+    font-size: 15px;
+}
+
+/* ==========================================================================
+   5. POLISHED CALL-TO-ACTIONS & FORM CONTROLS
+   ========================================================================== */
+.cta-button {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #0f172a;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    background-color: #d97706;
+    color: #ffffff;
+}
+
+/* Form Design Structure */
+.consulting-form {
+    background-color: #ffffff;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.input-block {
+    margin-bottom: 24px;
+}
+
+.input-block label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #334155;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.field-input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+}
+
+.field-input:focus {
+    outline: none;
+    border-color: #f59e0b;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
+}
+
+/* ==========================================================================
+   6. SITE FOOTER
+   ========================================================================== */
+footer {
+    background-color: #0f172a;
+    color: #64748b;
+    text-align: center;
+    padding: 40px 8%;
+    margin-top: 80px;
+    border-top: 1px solid #1e293b;
+}
+
+footer p {
+    font-size: 14px;
+}
